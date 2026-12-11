@@ -1,0 +1,1 @@
+Promedio v2.0 · por pikerby7 · [Código](https://github.com/IkerASierraR/Promedios) · [Releases](https://github.com/IkerASierraR/Promedios/releases) · [Issues](https://github.com/IkerASierraR/Promedios/issues)
